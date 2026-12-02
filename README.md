@@ -1,6 +1,6 @@
 # 1. Project Title
 
-# 📉 Customer Churn Prediction
+#  Customer Churn Prediction
 **TechnoSignia Software Training Institute | Project 2 | Days 36–50**
 
 ---
