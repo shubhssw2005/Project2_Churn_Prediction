@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Selected,Notes
+Logistic Regression,0.7694,0.4211,0.75,0.5393,0.8559,No,Best Recall and ROC-AUC; interpretable baseline
+Decision Tree,0.7625,0.4076,0.7049,0.5165,0.8077,No,Tuned to reduce overfitting (gap was 0.626)
+Random Forest (Final),0.82,0.5,0.625,0.5556,0.8391,YES - Final Model,Best Accuracy and F1; selected as final model
